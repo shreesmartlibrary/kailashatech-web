@@ -12,10 +12,10 @@ export default function HomePage() {
             </div>
           </div>
           <a
-            href="https://library.kailashatech.com"
+            href="mailto:shreesmartlibrary@gmail.com?subject=KailashaTech%20Library%20Demo%20Request"
             style={{ background: '#4f46e5', color: '#ffffff', textDecoration: 'none', fontSize: '13px', fontWeight: 600, padding: '9px 16px', borderRadius: '10px' }}
           >
-            Open Library App &rarr;
+            Request Demo &rarr;
           </a>
         </div>
       </header>
@@ -34,16 +34,16 @@ export default function HomePage() {
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
             <a
-              href="https://library.kailashatech.com"
+              href="mailto:shreesmartlibrary@gmail.com?subject=KailashaTech%20Demo%20Enquiry"
               style={{ background: '#ffffff', color: '#312e81', textDecoration: 'none', fontWeight: 700, fontSize: '14px', padding: '12px 20px', borderRadius: '12px' }}
             >
-              Launch KailashaTech Library
+              Request Early Access &amp; Demo
             </a>
             <a
-              href="mailto:shreesmartlibrary@gmail.com?subject=KailashaTech%20Demo%20Enquiry"
+              href="#contact"
               style={{ background: 'rgba(255,255,255,0.14)', color: '#ffffff', border: '1px solid rgba(255,255,255,0.35)', textDecoration: 'none', fontWeight: 600, fontSize: '14px', padding: '12px 20px', borderRadius: '12px' }}
             >
-              Request a Demo
+              Contact Sales
             </a>
           </div>
         </section>
@@ -57,9 +57,9 @@ export default function HomePage() {
             <p style={{ fontSize: '14px', color: '#475569', lineHeight: 1.55, margin: '0 0 16px 0' }}>
               Multi-tenant study hall &amp; reading room platform with shift-wise seat maps, lockers, 30–40m geo-fenced check-ins, Aadhaar KYC, UPI verification, and student mobile PWA.
             </p>
-            <a href="https://library.kailashatech.com" style={{ color: '#4f46e5', fontWeight: 600, fontSize: '13px', textDecoration: 'none' }}>
-              Visit library.kailashatech.com &rarr;
-            </a>
+            <span style={{ color: '#4f46e5', fontWeight: 600, fontSize: '13px' }}>
+              Private Beta &bull; Demo on Request
+            </span>
           </div>
 
           <div style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '18px', padding: '24px' }}>
