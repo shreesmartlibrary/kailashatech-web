@@ -1,3 +1,5 @@
+import EnquiryForm from '../components/EnquiryForm';
+
 export default function HomePage() {
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
@@ -12,10 +14,12 @@ export default function HomePage() {
             </div>
           </div>
           <a
-            href="mailto:shreesmartlibrary@gmail.com?subject=KailashaTech%20Library%20Demo%20Request"
+            href="https://library.kailashatech.com"
+            target="_blank"
+            rel="noopener noreferrer"
             style={{ background: '#4f46e5', color: '#ffffff', textDecoration: 'none', fontSize: '13px', fontWeight: 600, padding: '9px 16px', borderRadius: '10px' }}
           >
-            Request Demo &rarr;
+            Launch Library App &rarr;
           </a>
         </div>
       </header>
@@ -30,20 +34,22 @@ export default function HomePage() {
             Digital Infrastructure for Indian Study Libraries &amp; Communities
           </h1>
           <p style={{ fontSize: '16px', lineHeight: 1.6, color: '#e0e7ff', maxWidth: '680px', margin: '0 0 24px 0' }}>
-            KailashaTech builds lightweight, mobile-first software solutions with automated seat management, GPS geo-fenced attendance, UPI fee tracking, and community portals.
+            KailashaTech builds lightweight, mobile-first software solutions with automated seat management, GPS geo-fenced attendance, Book Bank tracking, UPI fee management, and community portals.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
             <a
-              href="mailto:shreesmartlibrary@gmail.com?subject=KailashaTech%20Demo%20Enquiry"
+              href="https://library.kailashatech.com"
+              target="_blank"
+              rel="noopener noreferrer"
               style={{ background: '#ffffff', color: '#312e81', textDecoration: 'none', fontWeight: 700, fontSize: '14px', padding: '12px 20px', borderRadius: '12px' }}
             >
-              Request Early Access &amp; Demo
+              Open KailashaTech Library &rarr;
             </a>
             <a
               href="#contact"
               style={{ background: 'rgba(255,255,255,0.14)', color: '#ffffff', border: '1px solid rgba(255,255,255,0.35)', textDecoration: 'none', fontWeight: 600, fontSize: '14px', padding: '12px 20px', borderRadius: '12px' }}
             >
-              Contact Sales
+              Send Enquiry
             </a>
           </div>
         </section>
@@ -52,14 +58,24 @@ export default function HomePage() {
         <h2 style={{ fontSize: '20px', fontWeight: 700, marginBottom: '16px' }}>Our Software Solutions</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px', marginBottom: '40px' }}>
           <div style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '18px', padding: '24px' }}>
-            <div style={{ fontSize: '12px', fontWeight: 700, color: '#4f46e5', textTransform: 'uppercase', marginBottom: '6px' }}>Flagship SaaS</div>
-            <h3 style={{ fontSize: '18px', fontWeight: 700, margin: '0 0 8px 0' }}>KailashaTech Library</h3>
+            <div style={{ fontSize: '12px', fontWeight: 700, color: '#4f46e5', textTransform: 'uppercase', marginBottom: '6px' }}>Flagship SaaS &bull; Live</div>
+            <h3 style={{ fontSize: '18px', fontWeight: 700, margin: '0 0 8px 0' }}>KailashaTech Library (KailashaLib)</h3>
             <p style={{ fontSize: '14px', color: '#475569', lineHeight: 1.55, margin: '0 0 16px 0' }}>
-              Multi-tenant study hall &amp; reading room platform with shift-wise seat maps, lockers, 30–40m geo-fenced check-ins, Aadhaar KYC, UPI verification, and student mobile PWA.
+              Multi-tenant study hall &amp; reading room platform with shift-wise seat maps, lockers, Book Bank, 30–40m geo-fenced check-ins, Aadhaar KYC, UPI verification, and student mobile PWA.
             </p>
-            <span style={{ color: '#4f46e5', fontWeight: 600, fontSize: '13px' }}>
-              Private Beta &bull; Demo on Request
-            </span>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', alignItems: 'center' }}>
+              <a
+                href="https://library.kailashatech.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ background: '#4f46e5', color: '#ffffff', textDecoration: 'none', fontWeight: 600, fontSize: '13px', padding: '8px 14px', borderRadius: '8px' }}
+              >
+                Open Web App &rarr;
+              </a>
+              <span style={{ fontSize: '12px', color: '#059669', fontWeight: 600 }}>
+                Android App (KailashaLib) &bull; Play Store Testing
+              </span>
+            </div>
           </div>
 
           <div style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '18px', padding: '24px' }}>
@@ -72,17 +88,20 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Contact & Info */}
+        {/* Contact & Enquiry */}
         <section id="contact" style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '18px', padding: '24px' }}>
-          <h2 style={{ fontSize: '18px', fontWeight: 700, margin: '0 0 8px 0' }}>Contact &amp; Verification Details</h2>
-          <p style={{ fontSize: '14px', color: '#475569', margin: '0 0 12px 0' }}>
-            <strong>Headquarters:</strong> Ranchi, Jharkhand, India &bull; <strong>Support Email:</strong> shreesmartlibrary@gmail.com &bull; <strong>Phone:</strong> +91 97715 02115
+          <h2 style={{ fontSize: '18px', fontWeight: 700, margin: '0 0 8px 0' }}>Contact &amp; Enquiry</h2>
+          <p style={{ fontSize: '14px', color: '#475569', lineHeight: 1.6, margin: '0 0 12px 0' }}>
+            <strong>Address:</strong> Plot no 548, Nitikhand 1, Indirapuram, Ghaziabad, UP 201301
+            <br />
+            <strong>Mobile:</strong> 7838811120 &bull; <strong>Email:</strong> kailashatech01@gmail.com
           </p>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', fontSize: '13px' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', fontSize: '13px', marginBottom: '8px' }}>
             <a href="https://library.kailashatech.com/privacy" style={{ color: '#4f46e5', textDecoration: 'none' }}>Privacy Policy</a>
             <a href="https://library.kailashatech.com/terms" style={{ color: '#4f46e5', textDecoration: 'none' }}>Terms &amp; Conditions</a>
             <a href="https://library.kailashatech.com/refund" style={{ color: '#4f46e5', textDecoration: 'none' }}>Refund Policy</a>
           </div>
+          <EnquiryForm />
         </section>
       </main>
 
